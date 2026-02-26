@@ -1,0 +1,116 @@
+.podium {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.podiumCard {
+  background: var(--surface);
+  padding: 2rem 1.5rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.podiumCard:hover { background: var(--surface2); }
+
+.first {
+  background: rgba(245, 200, 66, 0.05);
+  border-bottom: 3px solid var(--accent);
+}
+
+.rank {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1rem;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+
+.first .rank { color: var(--accent); font-size: 1.2rem; }
+
+.podiumTitle {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.03em;
+  line-height: 1.15;
+}
+
+.podiumRating {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.5rem;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.first .podiumRating { font-size: 3.5rem; }
+
+.podiumTeams {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+/* RANKED LIST */
+.rankedList {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 4rem;
+}
+
+.rankedItem {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1rem 1.5rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.rankedItem:last-child { border-bottom: none; }
+.rankedItem:hover { background: var(--surface2); }
+
+.rankNum {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  color: var(--muted);
+  min-width: 36px;
+  letter-spacing: 0.05em;
+}
+
+.rankedInfo { flex: 1; }
+
+.rankedTitle {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.2rem;
+}
+
+.rankedMeta {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.rankedRating {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.2rem;
+}
+
+.rankedRatingNum {
+  font-size: 0.75rem;
+  color: var(--muted);
+  font-family: 'DM Mono', monospace;
+}
